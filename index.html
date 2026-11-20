@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en" data-view="public">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Shift Change — all issues</title>
+<meta name="description" content="The weekly handover for people who run factories.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700;800&amp;family=Hanken+Grotesk:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap">
+<style>
+:root{--p-100:#eafdf8;--p-200:#aeecde;--p-500:#0fca9e;--p-700:#08785e;--p-900:#00382b;--b-900:#011e28;--b-800:#0b2c38;--b-700:#657a81;--b-500:#a6b2c2;--b-300:#e0e4ea;--b-200:#f0f2f5;--b-100:#f6f7f9;--b-50:#fbfbfc;--b-ink:#3b5560;--aqua:#00a6bc;--aqua-200:#d2faff;--aqua-ink:#007585;--blue:#005cf0;--blue-200:#e1edff;--blue-ink:#0047b8;--violet:#8686ff;--violet-200:#eaeaff;--violet-ink:#2a2a8b;--orange:#dc9417;--orange-200:#fff4d6;--orange-ink:#8a5600;--red:#ff2857;--red-200:#fcd9e7;--red-ink:#b0002a;--lime:#acce72;--lime-200:#e2eecf;--lime-ink:#3f5e0b;--f-head:"Saira","Segoe UI",Arial,sans-serif;--f-body:"Hanken Grotesk","Segoe UI",Arial,sans-serif;--f-mono:"Cascadia Mono",Consolas,"Courier New",monospace;--bg:#ffffff;--canvas:#f0f2f5;--surface:#ffffff;--surface-2:#f6f7f9;--surface-3:#f0f2f5;--ink:#011e28;--ink-2:#3b5560;--muted:#51636a;--line:#e0e4ea;--line-strong:#a6b2c2;--accent:#0fca9e;--accent-ink:#08785e;--accent-soft:#eafdf8;--link:#005cf0;--shadow:0 1px 0 #0000000a, 0 12px 32px -18px #011e2833}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#011e28;--canvas:#00161e;--surface:#0b2c38;--surface-2:#0f3442;--surface-3:#143d4c;--ink:#e8eef0;--ink-2:#c9d6db;--muted:#9fb1b8;--line:#ffffff1f;--line-strong:#ffffff3d;--accent:#0fca9e;--accent-ink:#5fe3c2;--accent-soft:#0fca9e1f;--link:#7fb0ff;--shadow:none}}
+:root[data-theme=dark]{--bg:#011e28;--canvas:#00161e;--surface:#0b2c38;--surface-2:#0f3442;--surface-3:#143d4c;--ink:#e8eef0;--ink-2:#c9d6db;--muted:#9fb1b8;--line:#ffffff1f;--line-strong:#ffffff3d;--accent:#0fca9e;--accent-ink:#5fe3c2;--accent-soft:#0fca9e1f;--link:#7fb0ff;--shadow:none}
+
+
+
+:root {
+  --floor: var(--canvas);          
+  --paper: var(--surface);         
+  --rule: var(--line);
+  --andon: var(--accent);          
+  --andon-ink: var(--b-900);       
+  --neg: var(--red);               
+  --tag: var(--link);              
+  --tag-bg: color-mix(in srgb, var(--link) 14%, var(--surface));
+  --night: var(--b-900);           
+  --night-fg: var(--b-50);
+  --night-mute: var(--b-500);
+  --night-rule: var(--b-800);
+  --font-display: var(--f-head);
+  --font-body: var(--f-body);
+  --font-mono: var(--f-mono);
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(3.2rem, 11vw, 5.6rem);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--floor); color: var(--ink);
+  font: 400 var(--step-0)/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-color: var(--andon); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: color-mix(in srgb, var(--andon) 22%, transparent); }
+:focus-visible { outline: 3px solid var(--andon); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+
+
+.sheet {
+  max-width: 680px; margin: 0 auto; background: var(--paper);
+  padding-block: 0 8px;
+}
+.pad { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 720px) {
+  .sheet { margin-block: 28px; }
+  .pad { padding-left: 44px; padding-right: 44px; }
+}
+
+
+.mast { padding-block: 18px 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.wordmark { font: 900 2.6rem/.9 var(--font-display); letter-spacing: -.005em; text-transform: uppercase; }
+.wordmark span { color: var(--andon); }
+.meta { font: 500 .74rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.tagline { font: italic 400 1rem/1.35 var(--font-body); color: var(--ink-2); padding-bottom: 14px; }
+.hazard { height: 6px; background: repeating-linear-gradient(-45deg, var(--andon) 0 10px, var(--night) 10px 20px); }
+.preheader { display: none; max-height: 0; overflow: hidden; }
+
+
+.kicker { font: 500 .78rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.section { padding-block: 34px; border-top: 1px solid var(--rule); }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.section-head h2 { font: 800 var(--step-2)/1 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+
+
+.board-wrap { background: var(--night); color: var(--night-fg); padding-block: 18px 6px; }
+.board-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 10px; border-bottom: 2px solid var(--andon); }
+.board-head h2 { font: 800 1.3rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.board-head span { font: 500 .7rem/1 var(--font-mono); color: var(--night-mute); letter-spacing: .08em; text-transform: uppercase; }
+.board { list-style: none; margin: 0; padding: 0; }
+.board a { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) auto; gap: 4px 14px; align-items: baseline; padding-block: 12px; border-bottom: 1px solid var(--night-rule); text-decoration: none; }
+.board a:hover { background: transparent; }
+.board a:hover h3 { text-decoration: underline; text-decoration-color: var(--andon); }
+.board .topic { font: 500 .7rem/1.3 var(--font-mono); color: var(--andon); letter-spacing: .1em; text-transform: uppercase; display: flex; gap: 6px; align-items: center; }
+.board .topic .icon { width: 15px; height: 15px; }
+.board h3 { font: 800 1.42rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+.board .line { grid-column: 2 / 3; font-size: .92rem; color: var(--night-mute); line-height: 1.4; }
+.board .sig { grid-row: 1 / 3; grid-column: 3; align-self: center; font: 500 .74rem/1.15 var(--font-mono); text-align: right; white-space: nowrap; }
+.board .sig b { display: block; font: 800 1.35rem/1 var(--font-display); color: var(--andon); }
+.icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 560px) {
+  .board a { grid-template-columns: minmax(0, 1fr) auto; }
+  .board .topic { grid-column: 1 / -1; }
+  .board .line { grid-column: 1 / 2; }
+  .board .sig { grid-row: 2 / 4; grid-column: 2; }
+}
+
+
+.lead h2.headline { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 10px 14px; }
+.standfirst { font-size: var(--step-1); line-height: 1.45; color: var(--ink-2); }
+.bignum { display: flex; align-items: flex-end; gap: 14px; margin-block: 22px; }
+.bignum b { font: 900 clamp(4rem, 17vw, 7rem)/.8 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.bignum span { font: 400 var(--step--1)/1.35 var(--font-mono); color: var(--muted); max-width: 22ch; padding-bottom: 6px; }
+.brevity { display: grid; gap: 12px; margin-top: 4px; }
+.brevity p strong { font-family: var(--font-mono); font-weight: 500; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; margin-right: 6px; }
+.more { display: inline-flex; gap: 6px; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 4px; }
+
+
+.stat { background: var(--andon); color: var(--andon-ink); }
+.stat .kicker { color: var(--andon-ink); opacity: .8; }
+.stat-num { font: 900 clamp(6rem, 30vw, 11rem)/.78 var(--font-display); letter-spacing: -.03em; margin-block: 14px 12px; }
+.stat-line { font: 600 var(--step-2)/1.15 var(--font-body); max-width: 26ch; }
+.stat-sub { margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 2px solid var(--andon-ink); padding-top: 12px; }
+.stat-sub div { font: 400 var(--step--1)/1.35 var(--font-mono); }
+.stat-sub b { display: block; font: 800 var(--step-2)/1 var(--font-display); }
+.stat .aside { margin-top: 18px; font-size: var(--step-0); }
+.stat a { text-decoration-color: var(--andon-ink); }
+.stat .src { margin-top: 12px; font: 400 .75rem/1.3 var(--font-mono); opacity: .8; }
+
+
+.stories { display: grid; gap: 30px; }
+.story h3 { font: 800 1.9rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 8px 10px; }
+.story p + p { margin-top: 10px; }
+.story .why { padding-left: 14px; border-left: 3px solid var(--andon); }
+.story .why strong { font: 500 .78rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.aside-us { font-size: var(--step--1); color: var(--ink-2); font-style: italic; }
+
+
+.chart { width: 100%; height: auto; display: block; margin-top: 8px; }
+.chart text { font-family: var(--font-mono); font-size: 13px; fill: var(--ink); }
+.chart .lbl { fill: var(--ink-2); }
+.chart .axis { stroke: var(--ink); stroke-width: 1.5; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .pos { fill: var(--ink); }
+.chart .hi { fill: var(--andon); }
+.chart .neg { fill: var(--neg); }
+.numbers-note { margin-top: 14px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 6px; }
+.chart-title { font: 600 var(--step-1)/1.3 var(--font-body); }
+
+
+.items { display: grid; gap: 22px; }
+.item h3 { font: 600 var(--step-1)/1.25 var(--font-body); margin-bottom: 6px; }
+.desk { background: color-mix(in srgb, var(--rule) 35%, var(--paper)); }
+.desk .disclose { font-size: var(--step--1); color: var(--muted); margin-bottom: 18px; font-style: italic; }
+.desk .items { gap: 16px; }
+.desk .item { display: grid; grid-template-columns: 1.2rem 1fr; gap: 8px; }
+.desk .item::before { content: "▸"; color: var(--andon); font-family: var(--font-mono); }
+.desk .item p { font-size: var(--step-0); }
+
+
+.cal { list-style: none; margin: 0; padding: 0; display: grid; }
+.cal li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.cal li:first-child { border-top: 1px solid var(--rule); }
+.cal .d { font: 800 1.5rem/1 var(--font-display); text-transform: uppercase; }
+.cal .d small { display: block; font: 500 .72rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; }
+
+
+.question { background: var(--night); color: var(--night-fg); }
+.question .kicker { color: var(--andon); }
+.question p.q { font: 400 var(--step-3)/1.08 var(--font-display); font-weight: 800; text-transform: uppercase; margin-top: 14px; }
+.question p.sub { margin-top: 14px; color: color-mix(in srgb, var(--night-fg) 75%, transparent); }
+
+
+.foot { padding-block: 30px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 14px; }
+.forward { border: 2px solid var(--ink); padding: 16px; font-size: var(--step-0); color: var(--ink); }
+.forward b { font: 800 var(--step-1)/1.1 var(--font-display); text-transform: uppercase; display: block; margin-bottom: 4px; }
+.sources { font-family: var(--font-mono); font-size: .75rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+
+.dives-head { background: var(--night); color: var(--night-fg); padding-block: 22px; }
+.dives-head h2 { font: 900 var(--step-3)/1 var(--font-display); text-transform: uppercase; }
+.dives-head p { color: color-mix(in srgb, var(--night-fg) 70%, transparent); font-size: var(--step--1); margin-top: 6px; font-family: var(--font-mono); }
+.dive { padding-block: 36px; border-top: 1px solid var(--rule); scroll-margin-top: 56px; }
+.dive h3 { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; margin-block: 8px 16px; }
+.dive p + p { margin-top: 14px; }
+.dive p { max-width: 62ch; }
+.dive .golinks { margin-top: 18px; font: 400 var(--step--1)/1.5 var(--font-mono); display: grid; gap: 4px; overflow-wrap: anywhere; }
+.back { display: inline-block; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.yesbut { margin-top: 14px; padding: 12px 14px; background: color-mix(in srgb, var(--andon) 16%, var(--paper)); font-size: var(--step-0); }
+
+
+@media (max-width: 520px) {
+  .stat-sub { grid-template-columns: 1fr; }
+}
+
+</style>
+</head>
+<body>
+<main class="sheet" id="front">
+<header class="mast pad"><h1 class="wordmark">Shift Change<span>.</span></h1><span class="meta">Archive · 5 issues</span></header>
+<p class="tagline pad">The weekly handover for people who run factories.</p>
+<div class="hazard" aria-hidden="true"></div>
+<section class="board-wrap pad" aria-labelledby="h-board"><div class="board-head"><h2 id="h-board">All issues</h2><span>Newest first</span></div><ol class="board"><li><a href="2026-W47/"><span class="topic">No. 04 · 20 Nov 2026</span><h3>Anthropic skills match DIY bot, PMI at 55</h3><span class="line">A DIY root-cause bot matched Anthropic&#x27;s new manufacturing skills, Schneider put AI agents on-prem and Czech factories hit a PMI of 55.</span><span class="sig"><b>Latest</b>issue</span></a></li><li><a href="2026-W46/"><span class="topic">No. 03 · 13 Nov 2026</span><h3>Dam SCADA in 2 hours, Czech output peaks</h3><span class="line">A dam control room built in two hours, Czech industry at a four-year high and an AI Ethan Mollick calls almost AGI, with a catch.</span></a></li><li><a href="2026-W45/"><span class="topic">No. 02 · 6 Nov 2026</span><h3>Czech factories hit a 4-year high</h3><span class="line">Czech factories hit their best reading since 2022, AI agents flunk real-time tests and shift logins get five fixes between admin/admin and MFA.</span></a></li><li><a href="2026-W44/"><span class="topic">No. 01 · 30 Oct 2026</span><h3>Czech factories grow, agents get a plug</h3><span class="line">Czech factories kept growing and hiring, AI agents are heading for OPC UA, and most firms still pilot AI more than they delegate to it.</span></a></li><li><a href="2026-W43/"><span class="topic">No. 00 · 23 Oct 2026</span><h3>Schneider buys PTC, robots go app-store</h3><span class="line">Robots went app-store, AI agents got a plug into factory software and Schneider bet $22.6bn on one industrial stack.</span></a></li></ol></section>
+<footer class="foot pad"><p>This issue is compiled with AI from publicly available sources and reviewed by the Productoo team before it is sent.</p><p class="kicker">Published by Productoo</p></footer>
+</main>
+</body>
+</html>

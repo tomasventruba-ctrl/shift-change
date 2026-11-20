@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" data-view="public">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Shift Change No. 00</title>
+<meta name="description" content="Robots went app-store, AI agents got a plug into factory software and Schneider bet $22.6bn on one industrial stack.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+
+
+:root {
+  --floor: #dfe2df;        
+  --paper: #f7f8f5;        
+  --ink: #15181c;
+  --ink-2: #3c434b;
+  --muted: #646c74;
+  --rule: #cfd3cd;
+  --andon: #f2b200;        
+  --andon-ink: #15181c;    
+  --neg: #b4472e;          
+  --tag: #2f5d8c;          
+  --tag-bg: #e6eef6;
+  --night: #15181c;        
+  --night-fg: #f1f2ee;
+  --night-mute: #9aa1a7;
+  --night-rule: #2c3238;
+  --font-display: "Big Shoulders Display", "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(3.2rem, 11vw, 5.6rem);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --floor: #0c0e10; --paper: #16191d; --ink: #e9ebe7; --ink-2: #c3c8c2; --muted: #969da3;
+    --rule: #2e343a; --andon: #f2b200; --andon-ink: #15181c; --neg: #e2785d;
+    --tag: #8db7e3; --tag-bg: #1b2733; --night: #0b0d0f; --night-fg: #f1f2ee; --night-rule: #23282d; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --floor: #0c0e10; --paper: #16191d; --ink: #e9ebe7; --ink-2: #c3c8c2; --muted: #969da3;
+  --rule: #2e343a; --andon: #f2b200; --andon-ink: #15181c; --neg: #e2785d;
+  --tag: #8db7e3; --tag-bg: #1b2733; --night: #0b0d0f; --night-fg: #f1f2ee; --night-rule: #23282d; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--floor); color: var(--ink);
+  font: 400 var(--step-0)/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-color: var(--andon); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: color-mix(in srgb, var(--andon) 22%, transparent); }
+:focus-visible { outline: 3px solid var(--andon); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+
+
+.sheet {
+  max-width: 680px; margin: 0 auto; background: var(--paper);
+  padding-block: 0 8px;
+}
+.pad { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 720px) {
+  .sheet { margin-block: 28px; }
+  .pad { padding-left: 44px; padding-right: 44px; }
+}
+
+
+.mast { padding-block: 18px 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.wordmark { font: 900 2.6rem/.9 var(--font-display); letter-spacing: -.005em; text-transform: uppercase; }
+.wordmark span { color: var(--andon); }
+.meta { font: 500 .74rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.tagline { font: italic 400 1rem/1.35 var(--font-body); color: var(--ink-2); padding-bottom: 14px; }
+.hazard { height: 6px; background: repeating-linear-gradient(-45deg, var(--andon) 0 10px, var(--night) 10px 20px); }
+.preheader { display: none; max-height: 0; overflow: hidden; }
+
+
+.kicker { font: 500 .78rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.section { padding-block: 34px; border-top: 1px solid var(--rule); }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.section-head h2 { font: 800 var(--step-2)/1 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+
+
+.board-wrap { background: var(--night); color: var(--night-fg); padding-block: 18px 6px; }
+.board-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 10px; border-bottom: 2px solid var(--andon); }
+.board-head h2 { font: 800 1.3rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.board-head span { font: 500 .7rem/1 var(--font-mono); color: var(--night-mute); letter-spacing: .08em; text-transform: uppercase; }
+.board { list-style: none; margin: 0; padding: 0; }
+.board a { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) auto; gap: 4px 14px; align-items: baseline; padding-block: 12px; border-bottom: 1px solid var(--night-rule); text-decoration: none; }
+.board a:hover { background: transparent; }
+.board a:hover h3 { text-decoration: underline; text-decoration-color: var(--andon); }
+.board .topic { font: 500 .7rem/1.3 var(--font-mono); color: var(--andon); letter-spacing: .1em; text-transform: uppercase; display: flex; gap: 6px; align-items: center; }
+.board .topic .icon { width: 15px; height: 15px; }
+.board h3 { font: 800 1.42rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+.board .line { grid-column: 2 / 3; font-size: .92rem; color: var(--night-mute); line-height: 1.4; }
+.board .sig { grid-row: 1 / 3; grid-column: 3; align-self: center; font: 500 .74rem/1.15 var(--font-mono); text-align: right; white-space: nowrap; }
+.board .sig b { display: block; font: 800 1.35rem/1 var(--font-display); color: var(--andon); }
+.icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 560px) {
+  .board a { grid-template-columns: minmax(0, 1fr) auto; }
+  .board .topic { grid-column: 1 / -1; }
+  .board .line { grid-column: 1 / 2; }
+  .board .sig { grid-row: 2 / 4; grid-column: 2; }
+}
+
+
+.lead h2.headline { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 10px 14px; }
+.standfirst { font-size: var(--step-1); line-height: 1.45; color: var(--ink-2); }
+.bignum { display: flex; align-items: flex-end; gap: 14px; margin-block: 22px; }
+.bignum b { font: 900 clamp(4rem, 17vw, 7rem)/.8 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.bignum span { font: 400 var(--step--1)/1.35 var(--font-mono); color: var(--muted); max-width: 22ch; padding-bottom: 6px; }
+.brevity { display: grid; gap: 12px; margin-top: 4px; }
+.brevity p strong { font-family: var(--font-mono); font-weight: 500; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; margin-right: 6px; }
+.more { display: inline-flex; gap: 6px; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 4px; }
+
+
+.stat { background: var(--andon); color: var(--andon-ink); }
+.stat .kicker { color: var(--andon-ink); opacity: .8; }
+.stat-num { font: 900 clamp(6rem, 30vw, 11rem)/.78 var(--font-display); letter-spacing: -.03em; margin-block: 14px 12px; }
+.stat-line { font: 600 var(--step-2)/1.15 var(--font-body); max-width: 26ch; }
+.stat-sub { margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 2px solid var(--andon-ink); padding-top: 12px; }
+.stat-sub div { font: 400 var(--step--1)/1.35 var(--font-mono); }
+.stat-sub b { display: block; font: 800 var(--step-2)/1 var(--font-display); }
+.stat .aside { margin-top: 18px; font-size: var(--step-0); }
+.stat a { text-decoration-color: var(--andon-ink); }
+.stat .src { margin-top: 12px; font: 400 .75rem/1.3 var(--font-mono); opacity: .8; }
+
+
+.stories { display: grid; gap: 30px; }
+.story h3 { font: 800 1.9rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 8px 10px; }
+.story p + p { margin-top: 10px; }
+.story .why { padding-left: 14px; border-left: 3px solid var(--andon); }
+.story .why strong { font: 500 .78rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.aside-us { font-size: var(--step--1); color: var(--ink-2); font-style: italic; }
+
+
+.chart { width: 100%; height: auto; display: block; margin-top: 8px; }
+.chart text { font-family: var(--font-mono); font-size: 13px; fill: var(--ink); }
+.chart .lbl { fill: var(--ink-2); }
+.chart .axis { stroke: var(--ink); stroke-width: 1.5; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .pos { fill: var(--ink); }
+.chart .hi { fill: var(--andon); }
+.chart .neg { fill: var(--neg); }
+.numbers-note { margin-top: 14px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 6px; }
+.chart-title { font: 600 var(--step-1)/1.3 var(--font-body); }
+
+
+.items { display: grid; gap: 22px; }
+.item h3 { font: 600 var(--step-1)/1.25 var(--font-body); margin-bottom: 6px; }
+.desk { background: color-mix(in srgb, var(--rule) 35%, var(--paper)); }
+.desk .disclose { font-size: var(--step--1); color: var(--muted); margin-bottom: 18px; font-style: italic; }
+.desk .items { gap: 16px; }
+.desk .item { display: grid; grid-template-columns: 1.2rem 1fr; gap: 8px; }
+.desk .item::before { content: "▸"; color: var(--andon); font-family: var(--font-mono); }
+.desk .item p { font-size: var(--step-0); }
+
+
+.cal { list-style: none; margin: 0; padding: 0; display: grid; }
+.cal li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.cal li:first-child { border-top: 1px solid var(--rule); }
+.cal .d { font: 800 1.5rem/1 var(--font-display); text-transform: uppercase; }
+.cal .d small { display: block; font: 500 .72rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; }
+
+
+.question { background: var(--night); color: var(--night-fg); }
+.question .kicker { color: var(--andon); }
+.question p.q { font: 400 var(--step-3)/1.08 var(--font-display); font-weight: 800; text-transform: uppercase; margin-top: 14px; }
+.question p.sub { margin-top: 14px; color: color-mix(in srgb, var(--night-fg) 75%, transparent); }
+
+
+.foot { padding-block: 30px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 14px; }
+.forward { border: 2px solid var(--ink); padding: 16px; font-size: var(--step-0); color: var(--ink); }
+.forward b { font: 800 var(--step-1)/1.1 var(--font-display); text-transform: uppercase; display: block; margin-bottom: 4px; }
+.sources { font-family: var(--font-mono); font-size: .75rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+
+.dives-head { background: var(--night); color: var(--night-fg); padding-block: 22px; }
+.dives-head h2 { font: 900 var(--step-3)/1 var(--font-display); text-transform: uppercase; }
+.dives-head p { color: color-mix(in srgb, var(--night-fg) 70%, transparent); font-size: var(--step--1); margin-top: 6px; font-family: var(--font-mono); }
+.dive { padding-block: 36px; border-top: 1px solid var(--rule); scroll-margin-top: 56px; }
+.dive h3 { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; margin-block: 8px 16px; }
+.dive p + p { margin-top: 14px; }
+.dive p { max-width: 62ch; }
+.dive .golinks { margin-top: 18px; font: 400 var(--step--1)/1.5 var(--font-mono); display: grid; gap: 4px; overflow-wrap: anywhere; }
+.back { display: inline-block; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.yesbut { margin-top: 14px; padding: 12px 14px; background: color-mix(in srgb, var(--andon) 16%, var(--paper)); font-size: var(--step-0); }
+
+
+@media (max-width: 520px) {
+  .stat-sub { grid-template-columns: 1fr; }
+}
+
+.site-nav { padding-block: 14px 0; font: 500 .74rem/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
+.site-nav a { text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<main class="sheet" id="front">
+<nav class="site-nav pad" aria-label="Archive"><a href="../">← All issues</a></nav>
+<div class="preheader">Robots went app-store, AI agents got a plug into factory software and Schneider bet $22.6bn on one industrial stack.</div>
+<header class="mast pad"><h1 class="wordmark">Shift Change<span>.</span></h1><span class="meta">No. 00 · Fri 23 Oct · 6 min</span></header>
+<p class="tagline pad">The weekly handover for people who run factories.</p>
+<div class="hazard" aria-hidden="true"></div>
+<section class="board-wrap pad" aria-labelledby="h-board"><div class="board-head"><h2 id="h-board">This week's board</h2><span>5 stories · 60 s</span></div><ol class="board"><li><a href="#story-ptc"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="3" width="6" height="6"/><path d="M6 9v3h12V9M12 12v4"/><rect x="8" y="16" width="8" height="5"/></svg>Industry</span><h3>Schneider buys PTC</h3><span class="line">CAD, plant software and industrial AI under one roof.</span><span class="sig"><b>$22.6bn</b>deal</span></a></li><li><a href="#story-agent-layer"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>Industrial AI</span><h3>AI agents plug into the factory</h3><span class="line">MES, CMMS and CAD vendors ship MCP connectors.</span><span class="sig"><b>MCP</b>open standard</span></a></li><li><a href="#story-robots"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h9M7.5 21v-4"/><circle cx="7.5" cy="15.5" r="1.8"/><path d="M8.8 14.2l5-5"/><circle cx="15" cy="8" r="1.8"/><path d="M16.6 7l3-3M19.6 4l1.4 2M19.6 4l-2-.6"/></svg>Robotics</span><h3>Robot programs go app-store</h3><span class="line">Schaeffler will reuse them across its plants.</span><span class="sig"><b>−40%</b>cost target</span></a></li><li><a href="#numbers"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Economy</span><h3>Exports lift Czech orders</h3><span class="line">German output beat forecasts too.</span><span class="sig"><b>▲ 9.3%</b>foreign orders</span></a></li><li><a href="#story-agents"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 10l-2.5 2.5L10 15M14 10l2.5 2.5L14 15"/></svg>Product &amp; AI</span><h3>Jira hands tickets to AI coders</h3><span class="line">Atlassian&#x27;s agent fixes its own security bugs.</span><span class="sig"><b>52%</b>fixed by AI</span></a></li></ol></section>
+<section class="section lead pad" aria-labelledby="h-lead"><span class="kicker">Lead story · Industrial software</span><h2 class="headline" id="h-lead">Schneider buys PTC: from CAD to shop floor under one roof</h2><p class="standfirst">The French group&#x27;s biggest deal ever puts Windchill, Creo and ThingWorx next to AVEVA and Cognite. The industrial software market is sorting itself into a few large stacks.</p><div class="bignum"><b>$22.6bn</b><span>in cash, $205 a share, a 42% premium on PTC&#x27;s last close</span></div><div class="brevity"><p><strong>Why it matters</strong>One owner would cover the path from a part&#x27;s design to the line that makes it to the AI that watches the line.</p><p><strong>The big picture</strong>Schneider bought industrial-AI firm Cognite for $3.1bn in June. This is the second step of the same plan.</p><p><strong>Yes, but</strong>Closing is expected by Q3 2027 and regulators will take a long look. Nothing changes on your shop floor this year.</p></div><a class="more" href="#story-ptc">Read the full story →</a></section>
+<section class="section stat pad" aria-labelledby="h-stat" id="stat"><span class="kicker">Stat of the week · Maintenance</span><p class="stat-num" aria-hidden="true">74%</p><h2 class="stat-line" id="h-stat">of maintenance teams have a critical asset that only one person knows how to fix.</h2><div class="stat-sub"><div><b>54%</b>of planned preventive maintenance actually gets done</div><div><b>82%</b>own a CMMS, only 39% use it consistently</div><div><b>46%</b>need three months or more to fill an open role</div></div><p class="aside">We see the same gap with our customers. That&#x27;s why repair steps and history in P4 sit on the machine record, not in someone&#x27;s head.</p><p class="src">Limble, State of Maintenance 2026, about 700 US maintenance and operations professionals. <a href="#story-maintenance">Read more →</a></p></section>
+<section class="section pad" aria-labelledby="h-stories"><div class="section-head"><h2 id="h-stories">On the floor this week</h2><span class="kicker">3 stories</span></div><div class="stories"><article class="story"><span class="kicker">Industrial IT · AI</span><h3>Factories are getting an agent layer</h3><p>At IMTS in Chicago, PTC Onshape, Rockwell Emulate3D, MachineMetrics, Limble and Vention all showed MCP servers: a standard socket that lets AI assistants read and operate their software.</p><p class="why"><strong>Why it matters</strong> The question for every MES and CMMS is shifting from &quot;does it have an API?&quot; to &quot;can an AI agent work with it safely?&quot;</p><p class="aside-us"><a href="#story-agent-layer">Read more →</a></p></article><article class="story"><span class="kicker">Robotics · Physical AI</span><h3>Robot programs that travel like apps</h3><p>Schaeffler is making Wandelbots NOVA the standard way to program robots across its plants. Cells are simulated in NVIDIA Omniverse before a robot moves, and a store of reusable robot skills is planned.</p><p>Factory software is heading the same way: in P4, process logic is drawn as no-code Flow diagrams instead of being coded plant by plant.</p><p class="why"><strong>Why it matters</strong> A robot task built once in one plant can be reused in the next, which is how software already works and robotics mostly doesn&#x27;t.</p><p class="aside-us">Schaeffler is aiming for up to 40% lower automation lifecycle costs. That is a target, not yet a result.</p><p class="aside-us"><a href="#story-robots">Read more →</a></p></article><article class="story"><span class="kicker">Automotive · EU policy</span><h3>The 2035 engine deal has a price tag: 70% Made in Europe</h3><p>Berlin and Paris want to cut new-car CO₂ by 90% by 2035 instead of 100%. In exchange, 70% of a car&#x27;s components (batteries excluded) and 10% of battery content would have to come from Europe.</p><p class="why"><strong>Why it matters</strong> For Czech tier-2 and tier-3 suppliers, a local-content rule redraws the sourcing map in their favour.</p><p class="aside-us">It is a joint position, not law. MEPs vote on 23 November.</p><p class="aside-us"><a href="#story-europe">Read more →</a></p></article></div></section>
+<section class="section pad" aria-labelledby="h-numbers" id="numbers"><div class="section-head"><h2 id="h-numbers">By the numbers</h2><span class="kicker">Czech industry · August</span></div><p class="chart-title">Orders are coming back, led by exports</p><svg class="chart" viewBox="0 0 440 234" role="img" aria-label="Orders are coming back, led by exports: Output +2.6%; New orders +5.9%; of which foreign +9.3%; of which domestic −0.5%; Employment −1%"><line class="grid" x1="239.8" y1="8" x2="239.8" y2="210"/><text x="239.8" y="228" text-anchor="middle" class="lbl">+2.5%</text><line class="grid" x1="297.1" y1="8" x2="297.1" y2="210"/><text x="297.1" y="228" text-anchor="middle" class="lbl">+5%</text><line class="grid" x1="354.5" y1="8" x2="354.5" y2="210"/><text x="354.5" y="228" text-anchor="middle" class="lbl">+7.5%</text><text x="182.4" y="228" text-anchor="middle" class="lbl">0</text><text x="0" y="33.0" class="lbl">Output</text><rect class="pos" x="182.4" y="17.0" width="59.7" height="22"/><text x="248.1" y="33.0">+2.6%</text><text x="0" y="73.0" class="lbl">New orders</text><rect class="pos" x="182.4" y="57.0" width="135.4" height="22"/><text x="323.8" y="73.0">+5.9%</text><text x="14" y="113.0" class="lbl">of which foreign</text><rect class="hi" x="182.4" y="97.0" width="213.4" height="22"/><text x="389.8" y="113.0" text-anchor="end" style="fill: var(--andon-ink)">+9.3%</text><text x="14" y="153.0" class="lbl">of which domestic</text><rect class="neg" x="170.9" y="137.0" width="11.5" height="22"/><text x="188.4" y="153.0">−0.5%</text><text x="0" y="193.0" class="lbl">Employment</text><rect class="neg" x="159.5" y="177.0" width="22.9" height="22"/><text x="188.4" y="193.0">−1%</text><line class="axis" x1="182.4" y1="8" x2="182.4" y2="210"/></svg><div class="numbers-note"><p><b>Germany</b> surprised on the upside: industrial output +2.0% month on month in August, against +0.5% expected.</p><p><b>And</b> rail vehicles led the Czech growth. Factories are filling more orders with slightly fewer people, so output per person is rising.</p><p>Getting more out of every hour on the line is the problem P4 was first built for: planning and running production.</p><p class="kicker">Sources: ČSÚ 7 Oct 2026 · Destatis via Teleborsa 7 Oct</p></div></section>
+<section class="section pad" aria-labelledby="h-corner"><div class="section-head"><h2 id="h-corner">Product &amp; AI corner</h2><span class="kicker">For the people who build the tools</span></div><div class="items"><div class="item"><h3>Jira now hands tickets to coding agents</h3><p>Assign a Jira issue to Cursor, GitHub Copilot or Atlassian&#x27;s own coding agent and follow every agent session in one view. Atlassian says 6,000 of its engineers work this way and the agent fixes 52% of its security vulnerabilities, cutting cycle time in half. Those are Atlassian&#x27;s own numbers about its own product. <a href="#story-agents">Read more →</a></p></div><div class="item"><h3>Describe it, get an app</h3><p>Atlassian&#x27;s Rovo Studio builds agents, automations and small apps from a plain-language description, with permissions, audit logs and a human approval step. Mercedes reports reclaiming 85% of the time it spent on duplicate defect reports. <span>P4 Platform is taking the same direction for factory apps: processes and screens built without code.</span></p></div></div></section>
+<section class="section desk pad" aria-labelledby="h-desk"><div class="section-head"><h2 id="h-desk">Meanwhile at Productoo</h2><span class="kicker">From our desk</span></div><p class="disclose">Shift Change is written by the team behind P4. Here is what we shipped lately, kept short.</p><div class="items"><div class="item"><p><b>Sign in with Google.</b> P4 now supports single sign-on with Google accounts. Microsoft sign-in is ready for the first customer who asks for it.</p></div><div class="item"><p><b>4.16 is out as &quot;The Apps &amp; Integration Platform&quot;.</b> Plants are moving to it now. One of them upgraded in a single day.</p></div><div class="item"><p><b>A customer built its own scheduling app.</b> The IT team of an automotive components supplier designed a production-scheduling workflow in P4 Configuration Studio without a single Productoo developer.</p></div></div></section>
+<section class="section pad" aria-labelledby="h-cal"><div class="section-head"><h2 id="h-cal">On the calendar</h2><span class="kicker">Next 30 days</span></div><ul class="cal"><li><span class="d">28 Oct<small>Webinar</small></span><span><b>State of Product 2027.</b> Atlassian asked 1,000 product leaders what AI really changed. Their headline: shipping faster wasn&#x27;t the hard part. Tamar Yehoshua and Claire Vo. <a href="https://www.atlassian.com/webinars/software/state-of-product-2027" target="_blank" rel="noopener">Register</a></span></li><li><span class="d">Early Nov<small>Data</small></span><span><b>German industrial output for September.</b> Is August&#x27;s rebound real?</span></li><li><span class="d">23 Nov<small>Vote</small></span><span><b>European Parliament votes</b> on the car CO₂ proposal behind the 70% Made in Europe offer.</span></li></ul></section>
+<section class="section question pad" aria-labelledby="h-q"><span class="kicker" id="h-q">Take it to Monday's stand-up</span><p class="q">Who is the only person on your team who can fix line 3, and what happens the week they&#x27;re on holiday?</p><p class="sub">Reply and tell us. The best answers go into the next issue, anonymised.</p></section>
+<footer class="foot pad"><div class="forward"><b>Forwarded this?</b>Shift Change lands every Friday at noon. Six minutes, no fluff.</div><p>Shift Change is written by Productoo, the company behind the P4 manufacturing platform. We pick stories for what they mean to people running plants, including when they say nothing about us.</p><p>This issue is compiled with AI from publicly available sources and reviewed by the Productoo team before it is sent.</p><div class="sources"><p class="kicker">Sources</p><a href="https://thenextweb.com/news/schneider-electric-ptc-22-6bn" target="_blank" rel="noopener">The Next Web</a> · <a href="https://iot-analytics.com/industrial-ai-tech-stack/" target="_blank" rel="noopener">IoT Analytics</a> · <a href="https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88223233" target="_blank" rel="noopener">Schaeffler</a> · <a href="https://www.euronews.com/2026/10/16/france-and-germany-strike-car-industry-deal-linking-2035-engine-rules-to-made-in-europe-pu" target="_blank" rel="noopener">Euronews</a> · <a href="https://industrial-compliance.co.uk/limble-report-maintenance/" target="_blank" rel="noopener">Industrial Compliance</a> · <a href="https://csu.gov.cz/rychle-informace/industry-august-2026" target="_blank" rel="noopener">ČSÚ</a></div></footer>
+<div class="dives-head pad"><h2>The full stories</h2><p>For when six minutes was not enough.</p></div><article class="dive pad" id="story-ptc"><span class="kicker">Lead story · Industrial software</span><h3>Schneider buys PTC: from CAD to shop floor under one roof</h3><p>Schneider Electric agreed on 5 October to buy PTC for $205 a share in cash, about $22.6bn. Including debt the deal values PTC at roughly $23.7bn, a 42.3% premium on its last closing price of $144.03. It is the largest acquisition in Schneider&#x27;s history.</p><p>PTC brings Windchill for product lifecycle management, Creo for CAD and ThingWorx for industrial IoT. Schneider already controls AVEVA, the industrial software house, and in June agreed to buy Cognite, an industrial data and AI company, for $3.1bn. Cognite will sit under AVEVA.</p><p>Put together, one group would cover the path from a part&#x27;s design to the line that produces it to the AI that monitors that line. Schneider is targeting about €250m a year in savings by the third year after closing.</p><p>Not every plant wants one landlord for all of it. Platforms such as P4 take the other route: an open layer that connects, without code, to whatever ERP or PLM a plant already runs.</p><p class="yesbut"><b>Yes, but:</b> closing is expected by Q3 2027, and competition authorities will look hard at a deal this size. For plants running PTC or AVEVA software, nothing changes this year. The questions worth asking now are about the road map and how open these products will stay to software from other vendors.</p><div class="golinks"><a href="https://thenextweb.com/news/schneider-electric-ptc-22-6bn" target="_blank" rel="noopener">The Next Web, 5 Oct 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-maintenance"><span class="kicker">Stat of the week · Maintenance</span><h3>74% of teams depend on one person</h3><p>Limble, a maintenance software vendor, surveyed nearly 700 maintenance and operations professionals in the US. Its State of Maintenance report describes teams that know what to do but can&#x27;t keep up.</p><p>Teams complete only 54% of the preventive maintenance they plan. 47% report more than ten hours of unplanned downtime a month. 46% say it takes three months or longer to fill an open role. And 74% have at least one critical asset that only a single person knows how to fix.</p><p>The tools exist but aren&#x27;t used. 82% own a CMMS, but only 39% use it consistently. 55% are using or piloting AI.</p><p>This is the problem we hear most from maintenance managers. In P4, repair steps and the history of every intervention are stored with the machine, so the next technician starts from the record instead of a phone call.</p><p class="yesbut"><b>Yes, but:</b> this is a vendor survey of US respondents, and the vendor sells the cure. The pattern still matches what European plants report: experienced technicians retire faster than knowledge gets written down.</p><div class="golinks"><a href="https://industrial-compliance.co.uk/limble-report-maintenance/" target="_blank" rel="noopener">Industrial Compliance, 15 Oct 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-agent-layer"><span class="kicker">Industrial IT · AI</span><h3>Factories are getting an agent layer</h3><p>IMTS 2026 in Chicago drew 91,295 registrants and 1,788 exhibitors. The quieter trend was in software: industrial vendors are shipping MCP servers. The Model Context Protocol is an open standard that lets AI assistants read data from an application and act in it.</p><p>PTC Onshape, Rockwell&#x27;s Emulate3D, MachineMetrics, the CMMS vendor Limble and Vention all presented one. IoT Analytics describes it as a new layer forming on top of the classic ISA-95 automation pyramid.</p><p>That changes what plants should ask when they buy software. &quot;Does it have an API?&quot; used to be enough. Now the question is whether an AI agent can work with the system, under which permissions, and with which approval steps.</p><p class="yesbut"><b>Yes, but:</b> most of what was shown are early integrations. A demo that ran four Universal Robots cobots as one cell was explicitly a proof of concept.</p><div class="golinks"><a href="https://iot-analytics.com/industrial-ai-tech-stack/" target="_blank" rel="noopener">IoT Analytics, 19 Oct 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-robots"><span class="kicker">Robotics · Physical AI</span><h3>Robot programs that travel like apps</h3><p>Schaeffler, the German automotive and industrial supplier, announced on 22 October a partnership with Wandelbots, a Dresden robotics software company. Wandelbots NOVA is set to become the standard platform for programming robots across Schaeffler&#x27;s plants.</p><p>Robot cells are first built and tested as simulations in NVIDIA Omniverse and Isaac Sim, then deployed to the real robots. Later, the partners plan a store of robotics applications, so a skill developed for one cell can be reused elsewhere, including by other companies.</p><p>Today most robot programs are written for one cell, by one integrator, in one vendor&#x27;s language. Treating them as portable software is what could make automation affordable for smaller lines.</p><p class="yesbut"><b>Yes, but:</b> the up to 40% lower automation lifecycle cost is Schaeffler&#x27;s target, not a measured result.</p><div class="golinks"><a href="https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88223233" target="_blank" rel="noopener">Schaeffler press release, 22 Oct 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-europe"><span class="kicker">Automotive · EU policy</span><h3>The 2035 engine deal has a price tag: 70% Made in Europe</h3><p>France and Germany have agreed a joint position on the EU&#x27;s 2035 rules for new cars. Instead of a full ban on combustion engines, fleets would cut CO₂ by 90%, with no obligation to offset the remaining 10%.</p><p>In return, 70% of a car&#x27;s components, excluding the battery, and 10% of battery content would have to be made in Europe. That turns a climate rule into an industrial-policy rule.</p><p>For Czech and Central European suppliers at tier 2 and tier 3, a local-content requirement means carmakers re-qualifying European sources. That is extra demand, and extra audits of where and how parts are made.</p><p class="yesbut"><b>Yes, but:</b> this is a Franco-German position, not EU law. The European Parliament votes on the Commission proposal in plenary on 23 November, and the final text will be negotiated after that.</p><div class="golinks"><a href="https://www.euronews.com/2026/10/16/france-and-germany-strike-car-industry-deal-linking-2035-engine-rules-to-made-in-europe-pu" target="_blank" rel="noopener">Euronews, 16 Oct 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-agents"><span class="kicker">Product &amp; AI corner</span><h3>Jira now hands tickets to coding agents</h3><p>Atlassian has turned Jira into a place where people assign work to AI agents. A Jira issue can go to Cursor, GitHub Copilot or Atlassian&#x27;s built-in coding agent, and one view shows every running agent session.</p><p>Atlassian says 6,000 of its engineers work this way. Its coding agent automatically fixes 52% of the company&#x27;s security vulnerabilities and has cut their cycle time in half. An AI Planner, announced as coming soon, turns product requirement documents and the codebase into a structured spec before any code is written.</p><p>For anyone running a product team the shift is practical. The ticket stops being a note for a developer and becomes an instruction an agent can execute, which raises the bar for how clearly tickets are written.</p><p class="yesbut"><b>Yes, but:</b> all figures come from Atlassian about its own product and its own engineering organisation.</p><div class="golinks"><a href="https://www.atlassian.com/webinars/software/agents-at-work-in-jira" target="_blank" rel="noopener">Atlassian, Agents at work in Jira ↗</a></div><a class="back" href="#front">← Back to the front page</a></article>
+</main>
+
+</body>
+</html>

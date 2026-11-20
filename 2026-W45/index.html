@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" data-view="public">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Shift Change No. 02</title>
+<meta name="description" content="Czech factories hit their best reading since 2022, AI agents flunk real-time tests and shift logins get five fixes between admin/admin and MFA.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700;800&amp;family=Hanken+Grotesk:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap">
+<style>
+:root{--p-100:#eafdf8;--p-200:#aeecde;--p-500:#0fca9e;--p-700:#08785e;--p-900:#00382b;--b-900:#011e28;--b-800:#0b2c38;--b-700:#657a81;--b-500:#a6b2c2;--b-300:#e0e4ea;--b-200:#f0f2f5;--b-100:#f6f7f9;--b-50:#fbfbfc;--b-ink:#3b5560;--aqua:#00a6bc;--aqua-200:#d2faff;--aqua-ink:#007585;--blue:#005cf0;--blue-200:#e1edff;--blue-ink:#0047b8;--violet:#8686ff;--violet-200:#eaeaff;--violet-ink:#2a2a8b;--orange:#dc9417;--orange-200:#fff4d6;--orange-ink:#8a5600;--red:#ff2857;--red-200:#fcd9e7;--red-ink:#b0002a;--lime:#acce72;--lime-200:#e2eecf;--lime-ink:#3f5e0b;--f-head:"Saira","Segoe UI",Arial,sans-serif;--f-body:"Hanken Grotesk","Segoe UI",Arial,sans-serif;--f-mono:"Cascadia Mono",Consolas,"Courier New",monospace;--bg:#ffffff;--canvas:#f0f2f5;--surface:#ffffff;--surface-2:#f6f7f9;--surface-3:#f0f2f5;--ink:#011e28;--ink-2:#3b5560;--muted:#51636a;--line:#e0e4ea;--line-strong:#a6b2c2;--accent:#0fca9e;--accent-ink:#08785e;--accent-soft:#eafdf8;--link:#005cf0;--shadow:0 1px 0 #0000000a, 0 12px 32px -18px #011e2833}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#011e28;--canvas:#00161e;--surface:#0b2c38;--surface-2:#0f3442;--surface-3:#143d4c;--ink:#e8eef0;--ink-2:#c9d6db;--muted:#9fb1b8;--line:#ffffff1f;--line-strong:#ffffff3d;--accent:#0fca9e;--accent-ink:#5fe3c2;--accent-soft:#0fca9e1f;--link:#7fb0ff;--shadow:none}}
+:root[data-theme=dark]{--bg:#011e28;--canvas:#00161e;--surface:#0b2c38;--surface-2:#0f3442;--surface-3:#143d4c;--ink:#e8eef0;--ink-2:#c9d6db;--muted:#9fb1b8;--line:#ffffff1f;--line-strong:#ffffff3d;--accent:#0fca9e;--accent-ink:#5fe3c2;--accent-soft:#0fca9e1f;--link:#7fb0ff;--shadow:none}
+
+
+
+:root {
+  --floor: var(--canvas);          
+  --paper: var(--surface);         
+  --rule: var(--line);
+  --andon: var(--accent);          
+  --andon-ink: var(--b-900);       
+  --neg: var(--red);               
+  --tag: var(--link);              
+  --tag-bg: color-mix(in srgb, var(--link) 14%, var(--surface));
+  --night: var(--b-900);           
+  --night-fg: var(--b-50);
+  --night-mute: var(--b-500);
+  --night-rule: var(--b-800);
+  --font-display: var(--f-head);
+  --font-body: var(--f-body);
+  --font-mono: var(--f-mono);
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(3.2rem, 11vw, 5.6rem);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--floor); color: var(--ink);
+  font: 400 var(--step-0)/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-color: var(--andon); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: color-mix(in srgb, var(--andon) 22%, transparent); }
+:focus-visible { outline: 3px solid var(--andon); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+
+
+.sheet {
+  max-width: 680px; margin: 0 auto; background: var(--paper);
+  padding-block: 0 8px;
+}
+.pad { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 720px) {
+  .sheet { margin-block: 28px; }
+  .pad { padding-left: 44px; padding-right: 44px; }
+}
+
+
+.mast { padding-block: 18px 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.wordmark { font: 900 2.6rem/.9 var(--font-display); letter-spacing: -.005em; text-transform: uppercase; }
+.wordmark span { color: var(--andon); }
+.meta { font: 500 .74rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.tagline { font: italic 400 1rem/1.35 var(--font-body); color: var(--ink-2); padding-bottom: 14px; }
+.hazard { height: 6px; background: repeating-linear-gradient(-45deg, var(--andon) 0 10px, var(--night) 10px 20px); }
+.preheader { display: none; max-height: 0; overflow: hidden; }
+
+
+.kicker { font: 500 .78rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.section { padding-block: 34px; border-top: 1px solid var(--rule); }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.section-head h2 { font: 800 var(--step-2)/1 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+
+
+.board-wrap { background: var(--night); color: var(--night-fg); padding-block: 18px 6px; }
+.board-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 10px; border-bottom: 2px solid var(--andon); }
+.board-head h2 { font: 800 1.3rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.board-head span { font: 500 .7rem/1 var(--font-mono); color: var(--night-mute); letter-spacing: .08em; text-transform: uppercase; }
+.board { list-style: none; margin: 0; padding: 0; }
+.board a { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) auto; gap: 4px 14px; align-items: baseline; padding-block: 12px; border-bottom: 1px solid var(--night-rule); text-decoration: none; }
+.board a:hover { background: transparent; }
+.board a:hover h3 { text-decoration: underline; text-decoration-color: var(--andon); }
+.board .topic { font: 500 .7rem/1.3 var(--font-mono); color: var(--andon); letter-spacing: .1em; text-transform: uppercase; display: flex; gap: 6px; align-items: center; }
+.board .topic .icon { width: 15px; height: 15px; }
+.board h3 { font: 800 1.42rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+.board .line { grid-column: 2 / 3; font-size: .92rem; color: var(--night-mute); line-height: 1.4; }
+.board .sig { grid-row: 1 / 3; grid-column: 3; align-self: center; font: 500 .74rem/1.15 var(--font-mono); text-align: right; white-space: nowrap; }
+.board .sig b { display: block; font: 800 1.35rem/1 var(--font-display); color: var(--andon); }
+.icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 560px) {
+  .board a { grid-template-columns: minmax(0, 1fr) auto; }
+  .board .topic { grid-column: 1 / -1; }
+  .board .line { grid-column: 1 / 2; }
+  .board .sig { grid-row: 2 / 4; grid-column: 2; }
+}
+
+
+.lead h2.headline { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 10px 14px; }
+.standfirst { font-size: var(--step-1); line-height: 1.45; color: var(--ink-2); }
+.bignum { display: flex; align-items: flex-end; gap: 14px; margin-block: 22px; }
+.bignum b { font: 900 clamp(4rem, 17vw, 7rem)/.8 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.bignum span { font: 400 var(--step--1)/1.35 var(--font-mono); color: var(--muted); max-width: 22ch; padding-bottom: 6px; }
+.brevity { display: grid; gap: 12px; margin-top: 4px; }
+.brevity p strong { font-family: var(--font-mono); font-weight: 500; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; margin-right: 6px; }
+.more { display: inline-flex; gap: 6px; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 4px; }
+
+
+.stat { background: var(--andon); color: var(--andon-ink); }
+.stat .kicker { color: var(--andon-ink); opacity: .8; }
+.stat-num { font: 900 clamp(6rem, 30vw, 11rem)/.78 var(--font-display); letter-spacing: -.03em; margin-block: 14px 12px; }
+.stat-line { font: 600 var(--step-2)/1.15 var(--font-body); max-width: 26ch; }
+.stat-sub { margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 2px solid var(--andon-ink); padding-top: 12px; }
+.stat-sub div { font: 400 var(--step--1)/1.35 var(--font-mono); }
+.stat-sub b { display: block; font: 800 var(--step-2)/1 var(--font-display); }
+.stat .aside { margin-top: 18px; font-size: var(--step-0); }
+.stat a { text-decoration-color: var(--andon-ink); }
+.stat .src { margin-top: 12px; font: 400 .75rem/1.3 var(--font-mono); opacity: .8; }
+
+
+.stories { display: grid; gap: 30px; }
+.story h3 { font: 800 1.9rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 8px 10px; }
+.story p + p { margin-top: 10px; }
+.story .why { padding-left: 14px; border-left: 3px solid var(--andon); }
+.story .why strong { font: 500 .78rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.aside-us { font-size: var(--step--1); color: var(--ink-2); font-style: italic; }
+
+
+.chart { width: 100%; height: auto; display: block; margin-top: 8px; }
+.chart text { font-family: var(--font-mono); font-size: 13px; fill: var(--ink); }
+.chart .lbl { fill: var(--ink-2); }
+.chart .axis { stroke: var(--ink); stroke-width: 1.5; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .pos { fill: var(--ink); }
+.chart .hi { fill: var(--andon); }
+.chart .neg { fill: var(--neg); }
+.numbers-note { margin-top: 14px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 6px; }
+.chart-title { font: 600 var(--step-1)/1.3 var(--font-body); }
+
+
+.items { display: grid; gap: 22px; }
+.item h3 { font: 600 var(--step-1)/1.25 var(--font-body); margin-bottom: 6px; }
+.desk { background: color-mix(in srgb, var(--rule) 35%, var(--paper)); }
+.desk .disclose { font-size: var(--step--1); color: var(--muted); margin-bottom: 18px; font-style: italic; }
+.desk .items { gap: 16px; }
+.desk .item { display: grid; grid-template-columns: 1.2rem 1fr; gap: 8px; }
+.desk .item::before { content: "▸"; color: var(--andon); font-family: var(--font-mono); }
+.desk .item p { font-size: var(--step-0); }
+
+
+.cal { list-style: none; margin: 0; padding: 0; display: grid; }
+.cal li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.cal li:first-child { border-top: 1px solid var(--rule); }
+.cal .d { font: 800 1.5rem/1 var(--font-display); text-transform: uppercase; }
+.cal .d small { display: block; font: 500 .72rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; }
+
+
+.question { background: var(--night); color: var(--night-fg); }
+.question .kicker { color: var(--andon); }
+.question p.q { font: 400 var(--step-3)/1.08 var(--font-display); font-weight: 800; text-transform: uppercase; margin-top: 14px; }
+.question p.sub { margin-top: 14px; color: color-mix(in srgb, var(--night-fg) 75%, transparent); }
+
+
+.foot { padding-block: 30px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 14px; }
+.forward { border: 2px solid var(--ink); padding: 16px; font-size: var(--step-0); color: var(--ink); }
+.forward b { font: 800 var(--step-1)/1.1 var(--font-display); text-transform: uppercase; display: block; margin-bottom: 4px; }
+.sources { font-family: var(--font-mono); font-size: .75rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+
+.dives-head { background: var(--night); color: var(--night-fg); padding-block: 22px; }
+.dives-head h2 { font: 900 var(--step-3)/1 var(--font-display); text-transform: uppercase; }
+.dives-head p { color: color-mix(in srgb, var(--night-fg) 70%, transparent); font-size: var(--step--1); margin-top: 6px; font-family: var(--font-mono); }
+.dive { padding-block: 36px; border-top: 1px solid var(--rule); scroll-margin-top: 56px; }
+.dive h3 { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; margin-block: 8px 16px; }
+.dive p + p { margin-top: 14px; }
+.dive p { max-width: 62ch; }
+.dive .golinks { margin-top: 18px; font: 400 var(--step--1)/1.5 var(--font-mono); display: grid; gap: 4px; overflow-wrap: anywhere; }
+.back { display: inline-block; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.yesbut { margin-top: 14px; padding: 12px 14px; background: color-mix(in srgb, var(--andon) 16%, var(--paper)); font-size: var(--step-0); }
+
+
+@media (max-width: 520px) {
+  .stat-sub { grid-template-columns: 1fr; }
+}
+
+.site-nav { padding-block: 14px 0; font: 500 .74rem/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
+.site-nav a { text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<main class="sheet" id="front">
+<nav class="site-nav pad" aria-label="Archive"><a href="../">← All issues</a></nav>
+<div class="preheader">Czech factories hit their best reading since 2022, AI agents flunk real-time tests and shift logins get five fixes between admin/admin and MFA.</div>
+<header class="mast pad"><h1 class="wordmark">Shift Change<span>.</span></h1><span class="meta">No. 02 · Fri 6 Nov · 4 min</span></header>
+<p class="tagline pad">The weekly handover for people who run factories.</p>
+<div class="hazard" aria-hidden="true"></div>
+<section class="board-wrap pad" aria-labelledby="h-board"><div class="board-head"><h2 id="h-board">This week's board</h2><span>4 stories · 60 s</span></div><ol class="board"><li><a href="#story-czech-pmi"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Economy</span><h3>Czech factories hit 4-year high</h3><span class="line">Orders, output and hiring all grew in October.</span><span class="sig"><b>55.0</b>PMI</span></a></li><li><a href="#story-realtime-bench"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>Industrial AI</span><h3>Realtime-Bench tests agents on the clock</h3><span class="line">Best model succeeds on under half of timed tasks.</span><span class="sig"><b>44%</b>best success rate</span></a></li><li><a href="#story-shift-accounts"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>Industrial IT</span><h3>IT/OT Insider maps shift logins</h3><span class="line">Five options between a shared password and MFA.</span><span class="sig"><b>5</b>options</span></a></li><li><a href="#story-industrial-routers"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>Industrial IT</span><h3>IoT Analytics sizes factory networks</h3><span class="line">Wi-Fi 7 and 5G upgrades drive replacements.</span><span class="sig"><b>$4.08bn</b>market by 2030</span></a></li></ol></section>
+<section class="section lead pad" aria-labelledby="h-lead"><span class="kicker">Lead story · Czech industry</span><h2 class="headline" id="h-lead">Czech factories reach their best reading since 2022</h2><p class="standfirst">The Czech manufacturing PMI rose to 55.0 in October, from 53.5 in September. New orders, output and hiring all grew, and exports led the way.</p><div class="bignum"><b>55.0</b><span>Czech manufacturing PMI, October (September: 53.5; above 50 means growth)</span></div><div class="brevity"><p><strong>Why it matters</strong>New orders have now grown for eight months in a row, and plants are adding people to fill them.</p><p><strong>The big picture</strong>Czechia beat the rest of the region: Hungary read 53.1, Poland 50.0 and Romania 48.7, per FXStreet.</p><p><strong>Yes, but</strong>Firms&#x27; 12-month expectations fell to their weakest since April on inflation worries, and suppliers are delivering more slowly.</p></div><a class="more" href="#story-czech-pmi">Read the full story →</a></section>
+<section class="section stat pad" aria-labelledby="h-stat" id="stat"><span class="kicker">Stat of the week · Industrial AI</span><p class="stat-num" aria-hidden="true">44%</p><h2 class="stat-line" id="h-stat">is the best success rate of any frontier model on tasks where the clock keeps running.</h2><div class="stat-sub"><div><b>36%</b>best Pass^3: the share of tasks solved on all three tries</div><div><b>3</b>clock modes: wall clock, paused clock and token clock</div></div><p class="src">Tang et al., Realtime-Bench: Can Frontier Models Solve Real-time Interactive Problems? Stanford Digital Economy Lab working paper, 22 Oct 2026. <a href="#story-realtime-bench">Read more →</a></p></section>
+<section class="section pad" aria-labelledby="h-stories"><div class="section-head"><h2 id="h-stories">On the floor this week</h2><span class="kicker">2 stories</span></div><div class="stories"><article class="story"><span class="kicker">Industrial IT · Security</span><h3>Shift logins: five options between admin/admin and MFA</h3><p>The IT/OT Insider walks through how plants can handle shared shift accounts in MES, LIMS, ERP and CMMS without making operators log in at every step.</p><p class="why"><strong>Why it matters</strong> Security wants every action traceable to a person. A lab technician moving between instruments wants no login screen. The article shows it is a choice per system, and often per action.</p><p class="aside-us">The five options: no control; a few generic accounts with limited rights; badge or fingerprint; individual passwords; individual accounts with MFA.</p><p class="aside-us"><a href="#story-shift-accounts">Read more →</a></p></article><article class="story"><span class="kicker">Industrial IT · Connectivity</span><h3>Factory networks are a $4bn market by 2030</h3><p>IoT Analytics expects industrial routers and access points to grow from $2.86bn in 2025 to $4.08bn in 2030, a 7.3% yearly rate.</p><p class="why"><strong>Why it matters</strong> Mobile robots and edge systems only work when the wireless underneath them does, and old gear is being replaced.</p><p class="aside-us">Only the free part of the article was used. Regional spend and vendor ranking sit behind a paid tier.</p><p class="aside-us"><a href="#story-industrial-routers">Read more →</a></p></article></div></section>
+<section class="section pad" aria-labelledby="h-numbers" id="numbers"><div class="section-head"><h2 id="h-numbers">By the numbers</h2><span class="kicker">Czech industry · PMI</span></div><p class="chart-title">Growth picked up to a four-year high</p><svg class="chart" viewBox="0 0 440 194" role="img" aria-label="Growth picked up to a four-year high: September +53.5index; October +55index; Long-run average +51.9index; No change +50index"><line class="grid" x1="239.2" y1="8" x2="239.2" y2="170"/><text x="239.2" y="188" text-anchor="middle" class="lbl">+20index</text><line class="grid" x1="328.4" y1="8" x2="328.4" y2="170"/><text x="328.4" y="188" text-anchor="middle" class="lbl">+40index</text><text x="150.0" y="188" text-anchor="middle" class="lbl">0</text><text x="0" y="33.0" class="lbl">September</text><rect class="pos" x="150.0" y="17.0" width="238.6" height="22"/><text x="382.6" y="33.0" text-anchor="end" style="fill: var(--paper)">+53.5index</text><text x="0" y="73.0" class="lbl">October</text><rect class="hi" x="150.0" y="57.0" width="245.3" height="22"/><text x="389.3" y="73.0" text-anchor="end" style="fill: var(--andon-ink)">+55index</text><text x="0" y="113.0" class="lbl">Long-run average</text><rect class="pos" x="150.0" y="97.0" width="231.5" height="22"/><text x="375.5" y="113.0" text-anchor="end" style="fill: var(--paper)">+51.9index</text><text x="0" y="153.0" class="lbl">No change</text><rect class="pos" x="150.0" y="137.0" width="223.0" height="22"/><text x="367.0" y="153.0" text-anchor="end" style="fill: var(--paper)">+50index</text><line class="axis" x1="150.0" y1="8" x2="150.0" y2="170"/></svg><div class="numbers-note"><p><b>Above 50</b> means the sector grew against the month before. All three readings are clear of it.</p><p><b>Exports</b> grew at their fastest rate since August 2021, per Trading Economics.</p><p class="kicker">Sources: Trading Economics, Czechia Manufacturing PMI, 2 Nov 2026</p></div></section>
+<section class="section pad" aria-labelledby="h-cal"><div class="section-head"><h2 id="h-cal">On the calendar</h2><span class="kicker">Next 30 days</span></div><ul class="cal"><li><span class="d">13 Nov<small>Webinar</small></span><span><b>IT/OT Academy Deep Dive: The State of GenAI in Manufacturing.</b> Monthly call from The IT/OT Insider. <a href="https://itotinsider.substack.com/p/how-do-we-deal-with-shift-accounts" target="_blank" rel="noopener">Details</a></span></li><li><span class="d">24–26 Nov<small>Fair</small></span><span><b>SPS Nuremberg.</b> The automation industry meets for three days. <a href="https://sps.mesago.com/nuernberg/en.html" target="_blank" rel="noopener">Official site</a></span></li><li><span class="d">Early Dec<small>Data</small></span><span><b>Czech manufacturing PMI for November.</b> Does the four-year high hold?</span></li></ul></section>
+<section class="section question pad" aria-labelledby="h-q"><span class="kicker" id="h-q">Take it to Monday's stand-up</span><p class="q">On your line, which decision has a deadline of seconds, and would you trust an agent with it?</p><p class="sub">Reply and tell us. The best answers go into the next issue, anonymised.</p></section>
+<footer class="foot pad"><div class="forward"><b>Forwarded this?</b>Shift Change lands every Friday at noon. Four minutes, no fluff.</div><p>Shift Change is written by Productoo, the company behind the P4 manufacturing platform. We pick stories for what they mean to people running plants, including when they say nothing about us.</p><p>This issue is compiled with AI from publicly available sources and reviewed by the Productoo team before it is sent.</p><div class="sources"><p class="kicker">Sources</p><a href="https://tradingeconomics.com/czech-republic/manufacturing-pmi/news/597219" target="_blank" rel="noopener">Trading Economics</a> · <a href="https://www.fxstreet.com/analysis/cee-manufacturing-outlook-turns-more-positive-202611030638" target="_blank" rel="noopener">FXStreet</a> · <a href="https://digitaleconomy.stanford.edu/publication/realtime-bench-can-frontier-models-solve-real-time-interactive-problems/" target="_blank" rel="noopener">Stanford Digital Economy Lab</a> · <a href="https://itotinsider.substack.com/p/how-do-we-deal-with-shift-accounts" target="_blank" rel="noopener">The IT/OT Insider</a> · <a href="https://iot-analytics.com/industrial-routers-and-access-points-market/" target="_blank" rel="noopener">IoT Analytics</a> · <a href="https://sps.mesago.com/nuernberg/en.html" target="_blank" rel="noopener">SPS Nuremberg</a></div></footer>
+<div class="dives-head pad"><h2>The full stories</h2><p>For when six minutes was not enough.</p></div><article class="dive pad" id="story-czech-pmi"><span class="kicker">Lead story · Czech industry</span><h3>Czech factories reach their best reading since 2022</h3><p>The Czech manufacturing PMI came in at 55.0 for October, against 53.5 in September and a forecast of 53, according to Trading Economics. It is the highest reading since February 2022 and well above the long-run average of 51.9. Any value above 50 means the sector grew against the month before.</p><p>New orders rose for the eighth month in a row, at the fastest pace since February 2022, with export sales growing at their fastest rate since August 2021. Output rose for an eleventh consecutive month and employment grew at its strongest since January 2022.</p><p>More orders and more people on the line make planning the bottleneck: which order runs where, and when. That is the job P4 started with.</p><p class="yesbut"><b>Yes, but:</b> input costs rose at their fastest pace since June, supplier delivery times lengthened on chip shortages, and a PMI is a survey of purchasing managers, not a count of output.</p><div class="golinks"><a href="https://tradingeconomics.com/czech-republic/manufacturing-pmi/news/597219" target="_blank" rel="noopener">Trading Economics, 2 Nov 2026 ↗</a><a href="https://www.fxstreet.com/analysis/cee-manufacturing-outlook-turns-more-positive-202611030638" target="_blank" rel="noopener">FXStreet, CEE manufacturing outlook, 3 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-realtime-bench"><span class="kicker">Stat of the week · Industrial AI</span><h3>AI agents struggle when the clock runs</h3><p>Realtime-Bench is a set of interactive game and web tasks where waiting costs you: the world moves while the model thinks. The authors run it in three modes. Under the wall clock, the environment advances at real inference speed. A paused clock removes the delay as a reference, and a token clock advances time with every token the model writes.</p><p>Under the wall clock the best model reaches 44% success and 36% Pass^3. The authors also report that more reasoning effort has mixed effects once time is short.</p><p class="yesbut"><b>Yes, but:</b> the tasks are games and web tasks, not a production line, and this is a working paper that has not been through peer review. Treat it as a map of where agents break, not a verdict on factory use.</p><div class="golinks"><a href="https://digitaleconomy.stanford.edu/publication/realtime-bench-can-frontier-models-solve-real-time-interactive-problems/" target="_blank" rel="noopener">Stanford Digital Economy Lab, Realtime-Bench ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-shift-accounts"><span class="kicker">Industrial IT · Security</span><h3>Shift logins: five options between admin/admin and MFA</h3><p>David Ariens and Willem van Lammeren of The IT/OT Insider limit the discussion to systems between control and office IT: the applications in a control room, lab or workshop, around Purdue levels 3 and 4. That covers MES, LIMS, ERP and CMMS.</p><p>They rank five options from shared passwords on a sticky note to individual accounts with MFA, which they call today&#x27;s gold standard but hard to apply on shared devices, in explosion-protected areas or when the network is down. Their answer is usually a mix: a badge tap for routine work and more friction as the action gets more sensitive.</p><p>Who logged this change is a question every shop-floor system, P4 included, ends up answering.</p><p class="yesbut"><b>Yes, but:</b> the authors write from an industrial-security consulting view, and the right mix depends on the plant&#x27;s own risk and regulation.</p><div class="golinks"><a href="https://itotinsider.substack.com/p/how-do-we-deal-with-shift-accounts" target="_blank" rel="noopener">The IT/OT Insider, 3 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-industrial-routers"><span class="kicker">Industrial IT · Connectivity</span><h3>Factory networks are a $4bn market by 2030</h3><p>IoT Analytics names four drivers: AGVs and AMRs in factories and warehouses that need coverage and on-board connectivity; rugged routers linking distributed sites such as utilities, rail, ports and mines; redundant links for critical infrastructure; and replacement of ageing gear with Wi-Fi 6/6E, Wi-Fi 7 and 5G/RedCap.</p><p>It expects shipments to rise from 4.6 million units in 2025 to 6.6 million in 2030, at a roughly flat average price of $620. Wi-Fi 6/6E and Wi-Fi 7 together should reach 79.1% of industrial Wi-Fi revenue in 2030, from 40.4% in 2025.</p><p class="yesbut"><b>Yes, but:</b> this is a market forecast from a research firm that sells the full report, and growth slows from 9% a year in 2020 to 2025 to 7.3% a year to 2030.</p><div class="golinks"><a href="https://iot-analytics.com/industrial-routers-and-access-points-market/" target="_blank" rel="noopener">IoT Analytics, 4 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article>
+</main>
+
+</body>
+</html>
