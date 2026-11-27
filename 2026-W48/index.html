@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en" data-view="public">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Shift Change No. 05</title>
+<meta name="description" content="Anthropic proved a rewrite by running old and new side by side, Czech industrial output hit a four-year high and AI agents learned to report doubt.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700;800&amp;family=Hanken+Grotesk:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap">
+<style>
+:root{--p-100:#eafdf8;--p-200:#aeecde;--p-500:#0fca9e;--p-700:#08785e;--p-900:#00382b;--b-900:#011e28;--b-800:#0b2c38;--b-700:#657a81;--b-500:#a6b2c2;--b-300:#e0e4ea;--b-200:#f0f2f5;--b-100:#f6f7f9;--b-50:#fbfbfc;--b-ink:#3b5560;--aqua:#00a6bc;--aqua-200:#d2faff;--aqua-ink:#007585;--blue:#005cf0;--blue-200:#e1edff;--blue-ink:#0047b8;--violet:#8686ff;--violet-200:#eaeaff;--violet-ink:#2a2a8b;--orange:#dc9417;--orange-200:#fff4d6;--orange-ink:#8a5600;--red:#ff2857;--red-200:#fcd9e7;--red-ink:#b0002a;--lime:#acce72;--lime-200:#e2eecf;--lime-ink:#3f5e0b;--f-head:"Saira","Segoe UI",Arial,sans-serif;--f-body:"Hanken Grotesk","Segoe UI",Arial,sans-serif;--f-mono:"Cascadia Mono",Consolas,"Courier New",monospace;--bg:#ffffff;--canvas:#f0f2f5;--surface:#ffffff;--surface-2:#f6f7f9;--surface-3:#f0f2f5;--ink:#011e28;--ink-2:#3b5560;--muted:#51636a;--line:#e0e4ea;--line-strong:#a6b2c2;--accent:#0fca9e;--accent-ink:#08785e;--accent-soft:#eafdf8;--link:#005cf0;--shadow:0 1px 0 #0000000a, 0 12px 32px -18px #011e2833}
+@media screen and (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#011e28;--canvas:#00161e;--surface:#0b2c38;--surface-2:#0f3442;--surface-3:#143d4c;--ink:#e8eef0;--ink-2:#c9d6db;--muted:#9fb1b8;--line:#ffffff1f;--line-strong:#ffffff3d;--accent:#0fca9e;--accent-ink:#5fe3c2;--accent-soft:#0fca9e1f;--link:#7fb0ff;--shadow:none}}
+:root[data-theme=dark]{--bg:#011e28;--canvas:#00161e;--surface:#0b2c38;--surface-2:#0f3442;--surface-3:#143d4c;--ink:#e8eef0;--ink-2:#c9d6db;--muted:#9fb1b8;--line:#ffffff1f;--line-strong:#ffffff3d;--accent:#0fca9e;--accent-ink:#5fe3c2;--accent-soft:#0fca9e1f;--link:#7fb0ff;--shadow:none}
+
+
+
+:root {
+  --floor: var(--canvas);          
+  --paper: var(--surface);         
+  --rule: var(--line);
+  --andon: var(--accent);          
+  --andon-ink: var(--b-900);       
+  --neg: var(--red);               
+  --tag: var(--link);              
+  --tag-bg: color-mix(in srgb, var(--link) 14%, var(--surface));
+  --night: var(--b-900);           
+  --night-fg: var(--b-50);
+  --night-mute: var(--b-500);
+  --night-rule: var(--b-800);
+  --font-display: var(--f-head);
+  --font-body: var(--f-body);
+  --font-mono: var(--f-mono);
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(3.2rem, 11vw, 5.6rem);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--floor); color: var(--ink);
+  font: 400 var(--step-0)/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-color: var(--andon); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { background: color-mix(in srgb, var(--andon) 22%, transparent); }
+:focus-visible { outline: 3px solid var(--andon); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+
+
+.sheet {
+  max-width: 680px; margin: 0 auto; background: var(--paper);
+  padding-block: 0 8px;
+}
+.pad { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 720px) {
+  .sheet { margin-block: 28px; }
+  .pad { padding-left: 44px; padding-right: 44px; }
+}
+
+
+.mast { padding-block: 18px 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.wordmark { font: 900 2.6rem/.9 var(--font-display); letter-spacing: -.005em; text-transform: uppercase; }
+.wordmark span { color: var(--andon); }
+.meta { font: 500 .74rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.tagline { font: italic 400 1rem/1.35 var(--font-body); color: var(--ink-2); padding-bottom: 14px; }
+.hazard { height: 6px; background: repeating-linear-gradient(-45deg, var(--andon) 0 10px, var(--night) 10px 20px); }
+.preheader { display: none; max-height: 0; overflow: hidden; }
+
+
+.kicker { font: 500 .78rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.section { padding-block: 34px; border-top: 1px solid var(--rule); }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.section-head h2 { font: 800 var(--step-2)/1 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+
+
+.board-wrap { background: var(--night); color: var(--night-fg); padding-block: 18px 6px; }
+.board-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 10px; border-bottom: 2px solid var(--andon); }
+.board-head h2 { font: 800 1.3rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.board-head span { font: 500 .7rem/1 var(--font-mono); color: var(--night-mute); letter-spacing: .08em; text-transform: uppercase; }
+.board { list-style: none; margin: 0; padding: 0; }
+.board a { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) auto; gap: 4px 14px; align-items: baseline; padding-block: 12px; border-bottom: 1px solid var(--night-rule); text-decoration: none; }
+.board a:hover { background: transparent; }
+.board a:hover h3 { text-decoration: underline; text-decoration-color: var(--andon); }
+.board .topic { font: 500 .7rem/1.3 var(--font-mono); color: var(--andon); letter-spacing: .1em; text-transform: uppercase; display: flex; gap: 6px; align-items: center; }
+.board .topic .icon { width: 15px; height: 15px; }
+.board h3 { font: 800 1.42rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .01em; }
+.board .line { grid-column: 2 / 3; font-size: .92rem; color: var(--night-mute); line-height: 1.4; }
+.board .sig { grid-row: 1 / 3; grid-column: 3; align-self: center; font: 500 .74rem/1.15 var(--font-mono); text-align: right; white-space: nowrap; }
+.board .sig b { display: block; font: 800 1.35rem/1 var(--font-display); color: var(--andon); }
+.icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 560px) {
+  .board a { grid-template-columns: minmax(0, 1fr) auto; }
+  .board .topic { grid-column: 1 / -1; }
+  .board .line { grid-column: 1 / 2; }
+  .board .sig { grid-row: 2 / 4; grid-column: 2; }
+}
+
+
+.lead h2.headline { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 10px 14px; }
+.standfirst { font-size: var(--step-1); line-height: 1.45; color: var(--ink-2); }
+.bignum { display: flex; align-items: flex-end; gap: 14px; margin-block: 22px; }
+.bignum b { font: 900 clamp(4rem, 17vw, 7rem)/.8 var(--font-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.bignum span { font: 400 var(--step--1)/1.35 var(--font-mono); color: var(--muted); max-width: 22ch; padding-bottom: 6px; }
+.brevity { display: grid; gap: 12px; margin-top: 4px; }
+.brevity p strong { font-family: var(--font-mono); font-weight: 500; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; margin-right: 6px; }
+.more { display: inline-flex; gap: 6px; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 4px; }
+
+
+.stat { background: var(--andon); color: var(--andon-ink); }
+.stat .kicker { color: var(--andon-ink); opacity: .8; }
+.stat-num { font: 900 clamp(6rem, 30vw, 11rem)/.78 var(--font-display); letter-spacing: -.03em; margin-block: 14px 12px; }
+.stat-line { font: 600 var(--step-2)/1.15 var(--font-body); max-width: 26ch; }
+.stat-sub { margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 2px solid var(--andon-ink); padding-top: 12px; }
+.stat-sub div { font: 400 var(--step--1)/1.35 var(--font-mono); }
+.stat-sub b { display: block; font: 800 var(--step-2)/1 var(--font-display); }
+.stat .aside { margin-top: 18px; font-size: var(--step-0); }
+.stat a { text-decoration-color: var(--andon-ink); }
+.stat .src { margin-top: 12px; font: 400 .75rem/1.3 var(--font-mono); opacity: .8; }
+
+
+.stories { display: grid; gap: 30px; }
+.story h3 { font: 800 1.9rem/1.02 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin-block: 8px 10px; }
+.story p + p { margin-top: 10px; }
+.story .why { padding-left: 14px; border-left: 3px solid var(--andon); }
+.story .why strong { font: 500 .78rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.aside-us { font-size: var(--step--1); color: var(--ink-2); font-style: italic; }
+
+
+.chart { width: 100%; height: auto; display: block; margin-top: 8px; }
+.chart text { font-family: var(--font-mono); font-size: 13px; fill: var(--ink); }
+.chart .lbl { fill: var(--ink-2); }
+.chart .axis { stroke: var(--ink); stroke-width: 1.5; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .pos { fill: var(--ink); }
+.chart .hi { fill: var(--andon); }
+.chart .neg { fill: var(--neg); }
+.numbers-note { margin-top: 14px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 6px; }
+.chart-title { font: 600 var(--step-1)/1.3 var(--font-body); }
+
+
+.items { display: grid; gap: 22px; }
+.item h3 { font: 600 var(--step-1)/1.25 var(--font-body); margin-bottom: 6px; }
+.desk { background: color-mix(in srgb, var(--rule) 35%, var(--paper)); }
+.desk .disclose { font-size: var(--step--1); color: var(--muted); margin-bottom: 18px; font-style: italic; }
+.desk .items { gap: 16px; }
+.desk .item { display: grid; grid-template-columns: 1.2rem 1fr; gap: 8px; }
+.desk .item::before { content: "▸"; color: var(--andon); font-family: var(--font-mono); }
+.desk .item p { font-size: var(--step-0); }
+
+
+.cal { list-style: none; margin: 0; padding: 0; display: grid; }
+.cal li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.cal li:first-child { border-top: 1px solid var(--rule); }
+.cal .d { font: 800 1.5rem/1 var(--font-display); text-transform: uppercase; }
+.cal .d small { display: block; font: 500 .72rem/1.3 var(--font-mono); color: var(--muted); letter-spacing: .06em; }
+
+
+.question { background: var(--night); color: var(--night-fg); }
+.question .kicker { color: var(--andon); }
+.question p.q { font: 400 var(--step-3)/1.08 var(--font-display); font-weight: 800; text-transform: uppercase; margin-top: 14px; }
+.question p.sub { margin-top: 14px; color: color-mix(in srgb, var(--night-fg) 75%, transparent); }
+
+
+.foot { padding-block: 30px; font-size: var(--step--1); color: var(--ink-2); display: grid; gap: 14px; }
+.forward { border: 2px solid var(--ink); padding: 16px; font-size: var(--step-0); color: var(--ink); }
+.forward b { font: 800 var(--step-1)/1.1 var(--font-display); text-transform: uppercase; display: block; margin-bottom: 4px; }
+.sources { font-family: var(--font-mono); font-size: .75rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+
+.dives-head { background: var(--night); color: var(--night-fg); padding-block: 22px; }
+.dives-head h2 { font: 900 var(--step-3)/1 var(--font-display); text-transform: uppercase; }
+.dives-head p { color: color-mix(in srgb, var(--night-fg) 70%, transparent); font-size: var(--step--1); margin-top: 6px; font-family: var(--font-mono); }
+.dive { padding-block: 36px; border-top: 1px solid var(--rule); scroll-margin-top: 56px; }
+.dive h3 { font: 800 var(--step-3)/1.02 var(--font-display); text-transform: uppercase; margin-block: 8px 16px; }
+.dive p + p { margin-top: 14px; }
+.dive p { max-width: 62ch; }
+.dive .golinks { margin-top: 18px; font: 400 var(--step--1)/1.5 var(--font-mono); display: grid; gap: 4px; overflow-wrap: anywhere; }
+.back { display: inline-block; margin-top: 18px; font: 500 var(--step--1)/1 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.yesbut { margin-top: 14px; padding: 12px 14px; background: color-mix(in srgb, var(--andon) 16%, var(--paper)); font-size: var(--step-0); }
+
+
+@media (max-width: 520px) {
+  .stat-sub { grid-template-columns: 1fr; }
+}
+
+.site-nav { padding-block: 14px 0; font: 500 .74rem/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
+.site-nav a { text-decoration: none; border-bottom: 2px solid var(--andon); padding-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<main class="sheet" id="front">
+<nav class="site-nav pad" aria-label="Archive"><a href="../">← All issues</a></nav>
+<div class="preheader">Anthropic proved a rewrite by running old and new side by side, Czech industrial output hit a four-year high and AI agents learned to report doubt.</div>
+<header class="mast pad"><h1 class="wordmark">Shift Change<span>.</span></h1><span class="meta">No. 05 · Fri 27 Nov · 4 min</span></header>
+<p class="tagline pad">The weekly handover for people who run factories.</p>
+<div class="hazard" aria-hidden="true"></div>
+<section class="board-wrap pad" aria-labelledby="h-board"><div class="board-head"><h2 id="h-board">This week's board</h2><span>4 stories · 60 s</span></div><ol class="board"><li><a href="#story-shadow-rewrite"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 10l-2.5 2.5L10 15M14 10l2.5 2.5L14 15"/></svg>Product &amp; AI</span><h3>Anthropic proves a rewrite by shadowing</h3><span class="line">Old and new API ran side by side.</span><span class="sig"><b>~5 months</b>Python to Rust</span></a></li><li><a href="#story-czech-output"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Economy</span><h3>Czech industry posts four-year high</h3><span class="line">September output rose across sectors.</span><span class="sig"><b>+6.2%</b>output, Sep y/y</span></a></li><li><a href="#story-valuetivity"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>Industrial AI</span><h3>Jon Smart: AI amplifies your silos</h3><span class="line">Faster building is not more value.</span><span class="sig"><b>~365 runs</b>of one migration script</span></a></li><li><a href="#story-agents-doubt"><span class="topic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>Industrial AI</span><h3>Livermore tests agents that admit doubt</h3><span class="line">Benchmark scores the honesty of 95% ranges.</span><span class="sig"><b>95%</b>intervals scored</span></a></li></ol></section>
+<section class="section lead pad" aria-labelledby="h-lead"><span class="kicker">Lead story · Product &amp; AI</span><h2 class="headline" id="h-lead">Anthropic rewrote its API in Rust and proved it by shadowing the old one</h2><p class="standfirst">A few engineers moved the service behind every Claude token from Python to Rust in about five months. The old system became the test: the new one ran beside it until responses matched.</p><div class="bignum"><b>~5 months</b><span>for the Python-to-Rust rewrite, verified against live traffic</span></div><div class="brevity"><p><strong>Why it matters</strong>Any migration gets safer when the old system stays running as the reference. You do not have to read every line of the new one, only prove that its outputs match.</p><p><strong>The big picture</strong>The same idea shows up in a second story this week: an IT/OT team moved 300 data feeds by adding one at a time and rebuilding the environment every night, so the script ran roughly 365 times before go-live.</p><p><strong>Yes, but</strong>It is one team&#x27;s account in an interview, and shadow comparison only works when the old system is a complete, trusted reference.</p></div><a class="more" href="#story-shadow-rewrite">Read the full story →</a></section>
+<section class="section stat pad" aria-labelledby="h-stat" id="stat"><span class="kicker">Stat of the week · Czech industry</span><p class="stat-num" aria-hidden="true">+6.2%</p><h2 class="stat-line" id="h-stat">is how much Czech industrial production grew in September versus a year earlier, the strongest reading since September 2022.</h2><div class="stat-sub"><div><b>+2.7%</b>month on month</div><div><b>+5%</b>manufacturing, y/y</div><div><b>+2.6%</b>January to September</div></div><p class="src">Trading Economics summary of Czech Statistical Office data, 6 Nov 2026. <a href="#story-czech-output">Read more →</a></p></section>
+<section class="section pad" aria-labelledby="h-stories"><div class="section-head"><h2 id="h-stories">On the floor this week</h2><span class="kicker">3 stories</span></div><div class="stories"><article class="story"><span class="kicker">Industrial AI · Ways of working</span><h3>Jon Smart: AI makes your silos busier, not better</h3><p>On the IT/OT Insider podcast, the author of Sooner Safer Happier argues that AI amplifies the way work is already organised.</p><p class="why"><strong>Why it matters</strong> If every silo builds faster, inventory simply piles up at the handoffs, and the real bottleneck stays prioritisation and getting results to users.</p><p class="aside-us">His test for knowable versus unknowable work: how many times have we done this exact thing, in this exact context, with these exact people?</p><p class="aside-us"><a href="#story-valuetivity">Read more →</a></p></article><article class="story"><span class="kicker">Industrial AI · Trustworthy agents</span><h3>Livermore tests whether AI agents can say how sure they are</h3><p>SciResearch-Eval asks agents to design lab experiments, then report each result with a 95% interval, scored against the exact truth.</p><p class="why"><strong>Why it matters</strong> A confident wrong number is worse than an honest range, because nobody downstream can tell the difference.</p><p class="aside-us"><a href="#story-agents-doubt">Read more →</a></p></article><article class="story"><span class="kicker">Economy · Czech manufacturing</span><h3>Czech manufacturing grew 5% in September</h3><p>Within the headline output figure, manufacturing accelerated from 2.7% in August to 5%.</p><p class="why"><strong>Why it matters</strong> Steadier demand puts pressure on capacity and changeovers first, which is where planning tools earn their keep.</p><p class="aside-us"><a href="#story-czech-manufacturing">Read more →</a></p></article></div></section>
+<section class="section pad" aria-labelledby="h-numbers" id="numbers"><div class="section-head"><h2 id="h-numbers">By the numbers</h2><span class="kicker">Czech industry · output</span></div><p class="chart-title">September jumped from a three-month low</p><svg class="chart" viewBox="0 0 440 154" role="img" aria-label="September jumped from a three-month low: July +3.1industrial output, % y/y; August +2.6industrial output, % y/y; September +6.2industrial output, % y/y"><line class="grid" x1="229.1" y1="8" x2="229.1" y2="130"/><text x="229.1" y="148" text-anchor="middle" class="lbl">+2industrial output, % y/y</text><line class="grid" x1="308.2" y1="8" x2="308.2" y2="130"/><text x="308.2" y="148" text-anchor="middle" class="lbl">+4industrial output, % y/y</text><line class="grid" x1="387.4" y1="8" x2="387.4" y2="130"/><text x="387.4" y="148" text-anchor="middle" class="lbl">+6industrial output, % y/y</text><text x="150.0" y="148" text-anchor="middle" class="lbl">0</text><text x="0" y="33.0" class="lbl">July</text><rect class="pos" x="150.0" y="17.0" width="122.6" height="22"/><text x="278.6" y="33.0">+3.1industrial output, % y/y</text><text x="0" y="73.0" class="lbl">August</text><rect class="pos" x="150.0" y="57.0" width="102.9" height="22"/><text x="258.9" y="73.0">+2.6industrial output, % y/y</text><text x="0" y="113.0" class="lbl">September</text><rect class="hi" x="150.0" y="97.0" width="245.3" height="22"/><text x="389.3" y="113.0" text-anchor="end" style="fill: var(--andon-ink)">+6.2industrial output, % y/y</text><line class="axis" x1="150.0" y1="8" x2="150.0" y2="130"/></svg><div class="numbers-note"><p><b>Reading it:</b> year-on-year change in real industrial production.</p><p class="kicker">Sources: Trading Economics (Czech Statistical Office data), 6 Nov 2026</p></div></section>
+<section class="section pad" aria-labelledby="h-corner"><div class="section-head"><h2 id="h-corner">Product &amp; AI corner</h2><span class="kicker">For the people who build the tools</span></div><div class="items"><div class="item"><h3>Anthropic lets an agent decide which changes need a human</h3><p>A Claude classifier runs on every pull request and decides whether a human review is needed, how many, and which team. For mechanical changes such as a version bump it can approve and deploy without one. <a href="#story-code-review-classifier">Read more →</a></p></div><div class="item"><h3>Teams spend more time building tools</h3><p>Engineers at Anthropic now spend a lot more time building tooling that speeds up their own work, and the time to complete a project no longer counts in promotions, impact does.</p></div></div></section>
+<section class="section pad" aria-labelledby="h-cal"><div class="section-head"><h2 id="h-cal">On the calendar</h2><span class="kicker">Next 30 days</span></div><ul class="cal"><li><span class="d">1 Dec<small>Data</small></span><span><b>Czech manufacturing PMI for November.</b> Does the October reading of 55 hold? Normally published on the first working day of the month. <a href="https://www.pmi.spglobal.com/" target="_blank" rel="noopener">S&amp;P Global PMI</a></span></li><li><span class="d">Early Dec<small>Data</small></span><span><b>Czech industry for October.</b> Does the four-year high hold? <a href="https://csu.gov.cz/statistika/shortterm-statistics-on-industry" target="_blank" rel="noopener">Czech Statistical Office</a></span></li></ul></section>
+<section class="section question pad" aria-labelledby="h-q"><span class="kicker" id="h-q">Take it to Monday's stand-up</span><p class="q">If you could run your next process change beside the old one for a month, what would you compare first?</p><p class="sub">Reply and tell us. The best answers go into the next issue, anonymised.</p></section>
+<footer class="foot pad"><div class="forward"><b>Forwarded this?</b>Shift Change lands every Friday at noon. Four minutes, no fluff.</div><p>Shift Change is written by Productoo, the company behind the P4 manufacturing platform. We pick stories for what they mean to people running plants, including when they say nothing about us.</p><p>This issue is compiled with AI from publicly available sources and reviewed by the Productoo team before it is sent.</p><div class="sources"><p class="kicker">Sources</p><a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in" target="_blank" rel="noopener">The Pragmatic Engineer</a> · <a href="https://itotinsider.substack.com/p/building-the-wrong-thing-faster-makes" target="_blank" rel="noopener">The IT/OT Insider</a> · <a href="https://tradingeconomics.com/czech-republic/industrial-production/news/599013" target="_blank" rel="noopener">Trading Economics</a> · <a href="https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks" target="_blank" rel="noopener">Import AI</a> · <a href="https://www.pmi.spglobal.com/" target="_blank" rel="noopener">S&amp;P Global PMI</a> · <a href="https://csu.gov.cz/statistika/shortterm-statistics-on-industry" target="_blank" rel="noopener">Czech Statistical Office</a></div></footer>
+<div class="dives-head pad"><h2>The full stories</h2><p>For when six minutes was not enough.</p></div><article class="dive pad" id="story-shadow-rewrite"><span class="kicker">Lead story · Product &amp; AI</span><h3>Anthropic rewrote its API in Rust and proved it by shadowing the old one</h3><p>In an interview with Gergely Orosz, Katelyn Lesse, who leads platform engineering at Anthropic, describes how the Messages API was rebuilt in Rust. The service handles authentication, tokenization, billing and safety checks before calling the GPU stack. Optimising the Python monolith still left a large CPU overhead.</p><p>Nobody on the team was a Rust expert. The existing Python API served as a perfect test harness: the new service shadowed it and the team iterated until all responses were identical. Lesse estimates engineers looked closely at only about 20% of the generated code.</p><p>Plant software faces the same question whenever logic moves, and running the old and new versions of a process side by side is a familiar answer. It is also how P4 Platform lets legacy application logic move step by step to Flow diagrams.</p><p>Her quote is the one to keep: as long as you can boil something down to make it verifiable, you do not have to look at every line.</p><p class="yesbut"><b>Yes, but:</b> one team&#x27;s account, in a podcast summary; shadow testing proves matching behaviour only for the traffic you replay, and the rewrite had the unusual luxury of a complete reference implementation.</p><div class="golinks"><a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in" target="_blank" rel="noopener">The Pragmatic Engineer, 25 Nov 2026 ↗</a><a href="https://itotinsider.substack.com/p/building-the-wrong-thing-faster-makes" target="_blank" rel="noopener">The IT/OT Insider, 23 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-czech-output"><span class="kicker">Stat of the week · Czech industry</span><h3>Czech industry posts its best month in four years</h3><p>Output rose 6.2% year on year in September, up from 2.6% in August. Seasonally adjusted, it grew 2.7% on the month, the highest level in nearly three years.</p><p>Manufacturing grew 5%, against 2.7% in August. Chemicals gained 6.3% and food products 6%.</p><p class="yesbut"><b>Yes, but:</b> one month is noisy: August was a three-month low and the nine-month total is up only 2.6%. The source also gives no forecast to compare against.</p><div class="golinks"><a href="https://tradingeconomics.com/czech-republic/industrial-production/news/599013" target="_blank" rel="noopener">Trading Economics, Czech Industrial Output Hits 4-Year High ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-valuetivity"><span class="kicker">Industrial AI · Ways of working</span><h3>Jon Smart: AI makes your silos busier, not better</h3><p>Smart traces output-focused management back to the first factory system in 1771 and argues digital and AI work is largely unknowable, so teams should optimise for time to learning. His bank example: build the riskiest part first and the team learns early that the rules need changing.</p><p>His alternative metric is Valuetivity: the most value, in the shortest time, with the least effort, balanced with quality, safety and happiness. He also notes that big technology shifts took around 30 years to show up in productivity numbers.</p><p class="yesbut"><b>Yes, but:</b> it is a conversation and a worldview, not a study; the stories are anecdotes from the guest, and the hosts sell training in the same field.</p><div class="golinks"><a href="https://itotinsider.substack.com/p/building-the-wrong-thing-faster-makes" target="_blank" rel="noopener">The IT/OT Insider, 23 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-agents-doubt"><span class="kicker">Industrial AI · Trustworthy agents</span><h3>Livermore tests whether AI agents can say how sure they are</h3><p>The task is a standard lab problem: measuring a material&#x27;s thermal properties with a heat-conduction simulator that may be under-resolved or physically wrong, and agents get one heating experiment plus four more they design.</p><p>When the simulator is missing real physics, the paper reports only GPT-6 Astra and Claude Fable 5.2 are reliable at default settings. The Claude 5.5 models recover only at their highest reasoning setting, and older and open-weight models do not.</p><p class="yesbut"><b>Yes, but:</b> a single lab task from a national laboratory, as summarised by Import AI; the paper itself was not checked here.</p><div class="golinks"><a href="https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks" target="_blank" rel="noopener">Import AI 482, 23 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-czech-manufacturing"><span class="kicker">Economy · Czech manufacturing</span><h3>Czech manufacturing grew 5% in September</h3><p>The Czech Statistical Office data, summarised by Trading Economics, also shows chemicals up 6.3%, food 6%, beverages 15.5% and energy supply 20.9% year on year.</p><p class="yesbut"><b>Yes, but:</b> the energy and beverage swings are large moves on small bases and say little about machine shops and assembly lines.</p><div class="golinks"><a href="https://tradingeconomics.com/czech-republic/industrial-production/news/599013" target="_blank" rel="noopener">Trading Economics, 6 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article><article class="dive pad" id="story-code-review-classifier"><span class="kicker">Product &amp; AI corner</span><h3>Anthropic lets an agent decide which changes need a human</h3><p>Lesse also describes an agent that is paged before the human on API on-call and sorts alerts into real and noise. The long-term goal is for it to handle incidents alone, but they are not there yet.</p><p>Two things have not changed: planning and alignment still take about as long as before, and teams remain two-pizza sized, around 5–8 people, because that is the right size to own a system and carry on-call.</p><p class="yesbut"><b>Yes, but:</b> these are one company&#x27;s practices, relayed as the host&#x27;s takeaways, and Anthropic&#x27;s risk thresholds are not published.</p><div class="golinks"><a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in" target="_blank" rel="noopener">The Pragmatic Engineer, 25 Nov 2026 ↗</a></div><a class="back" href="#front">← Back to the front page</a></article>
+</main>
+
+</body>
+</html>
